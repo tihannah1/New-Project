@@ -1,0 +1,4 @@
+console.log("JavaScript is working!");
+
+// Welcome message
+alert("Welcome to COMADE ADINI! 🎄");
